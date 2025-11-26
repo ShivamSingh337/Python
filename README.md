@@ -1,2 +1,2 @@
 # DA_Python
-Python for Data Analytics
+Basics of Python
